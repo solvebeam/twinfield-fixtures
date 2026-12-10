@@ -1,6 +1,6 @@
 {
   "name": "solvebeam/twinfield-fixtures",
-  "description": "Anonymized responses of the Twinfield SOAP and REST APIs, for the tests of the Twinfield SDKs",
+  "description": "Anonymized responses of the Twinfield SOAP and REST APIs, for the tests of the Twinfield SDKs.",
   "homepage": "https://github.com/solvebeam/twinfield-fixtures",
   "license": "MIT",
   "authors": [
