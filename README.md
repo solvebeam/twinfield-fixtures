@@ -1,5 +1,12 @@
 # twinfield-fixtures
 
+[![Latest version on npm](https://img.shields.io/npm/v/@solvebeam/twinfield-fixtures)](https://www.npmjs.com/package/@solvebeam/twinfield-fixtures)
+[![Latest version on Packagist](https://img.shields.io/packagist/v/solvebeam/twinfield-fixtures)](https://packagist.org/packages/solvebeam/twinfield-fixtures)
+[![CI](https://img.shields.io/github/actions/workflow/status/solvebeam/twinfield-fixtures/ci.yml?branch=main&label=ci)](https://github.com/solvebeam/twinfield-fixtures/actions/workflows/ci.yml)
+[![License](https://img.shields.io/github/license/solvebeam/twinfield-fixtures)](LICENSE)
+
+**npm:** [@solvebeam/twinfield-fixtures](https://www.npmjs.com/package/@solvebeam/twinfield-fixtures) · **Packagist:** [solvebeam/twinfield-fixtures](https://packagist.org/packages/solvebeam/twinfield-fixtures) · **Changelog:** [CHANGELOG.md](CHANGELOG.md)
+
 Anonymized responses of the Twinfield SOAP and REST APIs. The tests of the Twinfield SDKs replay them instead of
 calling Twinfield:
 
