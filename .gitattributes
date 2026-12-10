@@ -1,0 +1,6 @@
+# Keep the Composer package small: only the fixtures, composer.json, README.md, CHANGELOG.md and LICENSE are shipped.
+/.gitattributes export-ignore
+/.github        export-ignore
+/.gitignore     export-ignore
+/bin            export-ignore
+/package.json   export-ignore

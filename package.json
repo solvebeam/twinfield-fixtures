@@ -1,0 +1,25 @@
+{
+	"name": "@solvebeam/twinfield-fixtures",
+	"version": "1.0.0",
+	"description": "Anonymized responses of the Twinfield SOAP and REST APIs, for the tests of the Twinfield SDKs",
+	"keywords": [
+		"twinfield",
+		"fixtures",
+		"testing",
+		"soap",
+		"rest"
+	],
+	"homepage": "https://github.com/solvebeam/twinfield-fixtures#readme",
+	"bugs": "https://github.com/solvebeam/twinfield-fixtures/issues",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/solvebeam/twinfield-fixtures.git"
+	},
+	"license": "MIT",
+	"author": "SolveBeam",
+	"files": [
+		"rest",
+		"soap",
+		"CHANGELOG.md"
+	]
+}
