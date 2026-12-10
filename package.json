@@ -1,6 +1,6 @@
 {
 	"name": "@solvebeam/twinfield-fixtures",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Anonymized responses of the Twinfield SOAP and REST APIs, for the tests of the Twinfield SDKs.",
 	"keywords": [
 		"twinfield",
